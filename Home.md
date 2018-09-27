@@ -1,1 +1,1 @@
-Welcome to the modularElectronics wiki!
+![class hierarchy](https://github.com/afylab/modularElectronics/blob/master/wiki/modularElectronicsWiki.png)
